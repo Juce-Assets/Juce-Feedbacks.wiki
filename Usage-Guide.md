@@ -1,4 +1,4 @@
-# Usage
+# Usage Guide
 ## Feedbacks Player
 It's very easy to start creating feedbacks. First of all, add a FeedbacksPlayer component to any GameObject. 
 
