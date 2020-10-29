@@ -33,3 +33,5 @@ Once it's playing, you can:
 - Complete the feedback, so it instantly reaches its final state.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide15.png) 
+
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Creating-new-feedbacks)
