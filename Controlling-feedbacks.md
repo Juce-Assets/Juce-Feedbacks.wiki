@@ -34,4 +34,4 @@ Once it's playing, you can:
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide15.png) 
 
-### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Creating-new-feedbacks)
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Modifying-values-through-scripting)
