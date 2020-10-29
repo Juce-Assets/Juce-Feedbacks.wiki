@@ -11,4 +11,4 @@ Or you can also create a new GameObject yourself, and add the FeedbacksPlayer co
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide2.png)
 
-#### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home)
+#### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Feedbacks-Player)
