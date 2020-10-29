@@ -17,3 +17,5 @@ In the example, we have created a Transform Position feedback, which is used to 
 Mostly, all the feedbacks follow the same structure, which you can see here. Some of them may have more or less elements, depending on the needs of each feedback.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/FeedbackSections.png)
+
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Controlling-feedbacks)
