@@ -10,3 +10,5 @@ To begin with, go to "Juce/Feedbacks/Create Feedback Player" to create your firs
 Or you can also create a new GameObject yourself, and add the FeedbacksPlayer component to it:
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide2.png)
+
+#### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home)
