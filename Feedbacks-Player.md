@@ -18,7 +18,7 @@ Mostly, all the feedbacks follow the same structure, which you can see here. Som
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/FeedbackSections.png)
 
-### Extra functions
+### Extra functions:
 
 If you press the three dotted button to the right of any feedback, you can see extra functionality:
 
