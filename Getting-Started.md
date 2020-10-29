@@ -13,7 +13,7 @@ Or you can also create a new GameObject yourself, and add the FeedbacksPlayer co
 
 ### IMPORTANT!! 
 
-Due to some limitation on Unity, the FeedbacksPlayer component does not support the Unity functionality of CopyComponent and PasteComponentAsNew/PastComponentValues.
+Due to some Unity limitations, the FeedbacksPlayer component does not support the Unity functionality of CopyComponent and PasteComponentAsNew/PastComponentValues.
 If you want to copy and paste all the feedbacks from one FeedbacksPlayer to the other, please use the CopyAll/PasteAll buttons that you can find at the bottom of the component.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide10.png)
