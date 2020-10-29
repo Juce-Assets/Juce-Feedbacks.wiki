@@ -1,3 +1,5 @@
+[Home](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home) >> Usage Guide
+
 # Usage Guide
 Here you will find the different sections to get you started with Juce-Feedbacks:
 
