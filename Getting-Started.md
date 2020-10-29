@@ -1,1 +1,3 @@
 #### [Home](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home) >> [Usage guide](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Usage-guide) >> Getting started
+
+Setting up your feedbacks is extremely easy, fast, and fun. The inspectors have been designed to be simple yet efficient, and provide you with all the info you need at runtime. Simply add feedbacks, tweak them to your liking, test them in realtime, and enjoy all that good gamefeel!
