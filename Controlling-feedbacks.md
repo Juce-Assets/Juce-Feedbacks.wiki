@@ -14,6 +14,8 @@ You just need to get a reference of the FeedbacksPlayer, and then call Play();
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide14.png)
 
+![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide33.png)
+
 ### Knowing when finished
 
 To know if a FeedbacksPlayer has finished playing, you have two ways:
