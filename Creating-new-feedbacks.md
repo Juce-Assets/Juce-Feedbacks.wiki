@@ -4,7 +4,7 @@
 
 Creating new feedbacks is very easy if you know what you are doing. In this section, you will learn all the necessary steps!
 
-### Setup
+### Setup:
 
 To start, you need to create a new class that inherits from Feedback. For the feedback to be shown by the FeedbacksPlayer, you will need to add the FeedbackIdentifier attribute, where the first value is the name of the feedback, and the second one is the category. 
 
@@ -26,7 +26,7 @@ Next you will need to override the following functions:
 
 - OnExecute: function that is actually called when the feedback starts. We will see more information about this in the following sections.
 
-### Variables
+### Variables:
 
 Next, you will need to define which variables do you need to use. The Feedbacks library normally follows the image pattern, but you can do what you please.
 
@@ -49,13 +49,13 @@ There are examples of each of them on the code.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide21.png)
 
-### Scripting
+### Scripting:
 
 To make sure your new feedback can be modified through scripting, you need to create public acces to your variables, so they can be modified from the outside.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide22.png)
 
-### Functionality
+### Functionality:
 
 To see how to create functionality, we will follow the TransformPositionFeedback as an example. 
 
