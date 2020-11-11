@@ -2,7 +2,7 @@
 
 ## Controlling feedbacks
 
-### Playing
+### Playing:
 
 You have two principal ways of playing a FeedbacksPlayer. The first of them is setting the component to Execute On Awake. If the setting is toggled, it will play at the moment the component is spawned.
 
@@ -30,7 +30,7 @@ To know if a FeedbacksPlayer has finished playing, you have two ways:
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide17.png)
 
-### Extra control
+### Extra control:
 
 Once it's playing, you can:
 - Kill the feedback, so it instantly stops playing.
