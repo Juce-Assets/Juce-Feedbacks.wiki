@@ -1,5 +1,7 @@
 #### [Home](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home) >> [Usage guide](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Usage-guide) >> Controlling feedbacks
 
+## Controlling feedbacks
+
 ### Playing
 
 You have two principal ways of playing a FeedbacksPlayer. The first of them is setting the component to Execute On Awake. If the setting is toggled, it will play at the moment the component is spawned.
