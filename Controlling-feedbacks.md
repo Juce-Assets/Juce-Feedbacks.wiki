@@ -34,4 +34,4 @@ To know if a FeedbacksPlayer has finished playing, you have two ways:
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide17.png)
 
-### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Modifying-values-through-scripting)
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Global-FeedbacksPlayers)
