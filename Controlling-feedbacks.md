@@ -16,6 +16,8 @@ You just need to get a reference of the FeedbacksPlayer, and then call Play();
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide14.png)
 
+You can also call `Kill()`, to automatically stop the execution, or `Complete()`, to automatically reach the final state.
+
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide15.png)
 
 ### Knowing when finished
