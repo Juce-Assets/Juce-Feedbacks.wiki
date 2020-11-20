@@ -12,7 +12,7 @@ To start, you need to select the toggle named Used By Script, and then assign a 
 
 ### Usage:
 
-Then, from code, you just need to use `JuceFeedbacks.GetFeedbacksPlayer`, with the id that you set on the editor:
+Then, from code (with the namespace Juce.Feedbacks), you just need to use `JuceFeedbacks.GetFeedbacksPlayer`, with the id that you set on the editor:
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide35.png)
 
