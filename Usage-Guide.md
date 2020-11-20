@@ -3,7 +3,7 @@
 ## Usage guide
 Here you will find the different sections to get you started with Juce-Feedbacks:
 
-[Enabling TextMeshPro](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Enanbling-TextMeshPro)
+- [Enabling TextMeshPro](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Enanbling-TextMeshPro)
 
 - [Getting started](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Getting-started)
 - [Feedbacks player](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Feedbacks-player)
