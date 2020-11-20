@@ -1,6 +1,6 @@
-#### [Home](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home) >> [Usage guide](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Usage-guide) >> Creating new feedbacks
+#### [Home](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Home) >> [Usage guide](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Usage-guide) >> Global FeedbacksPlayers
 
-## Creating new feedbacks
+## Global FeedbacksPlayers
 
 Creating new feedbacks is very easy if you know what you are doing. In this section, you will learn all the necessary steps!
 
