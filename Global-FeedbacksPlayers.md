@@ -77,3 +77,5 @@ First, it needs the delay sequence, and then, the sequence that has all the func
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide27.png)
 
 If you don't have delay nor functionality, you can leave them to null.
+
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Modifying-values-through-scripting)
