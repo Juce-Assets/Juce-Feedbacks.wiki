@@ -2,7 +2,7 @@
 
 ## Global FeedbacksPlayers
 
-If you won't want to directly reference FeedbacksPlayer components through the editor, you can get them using a global reference.
+If you won't want to directly reference FeedbacksPlayer components through the editor, you can get them using a global reference:
 
 ### Setup:
 
