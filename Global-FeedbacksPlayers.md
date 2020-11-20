@@ -16,10 +16,11 @@ Then, from code, you just need to use `JuceFeedbacks.GetFeedbacksPlayer`, with t
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide35.png)
 
-You can also the safe version `JuceFeedbacks.TryGetFeedbacksPlayer`, that will return false if the FeedbacksPlayer is not found, and output the FeedbacksPlayer if found
+You can also the safe version `JuceFeedbacks.TryGetFeedbacksPlayer`, that will return false if the FeedbacksPlayer is not found, and output the FeedbacksPlayer if found.
 
 ### Warning:
-
-The id needs to be unique for all the FeedbacksPlayers avaliable on the current loaded scenes. If there is two duplicate ids, an error will prompt on the console.
+- If the toggle Used By Script is not selected, you won't be able to retrieve the FeedbacksPlayer.
+- The id cannot be empty.
+- The id needs to be unique for all the FeedbacksPlayers avaliable on the current loaded scenes. If there is two duplicate ids, an error will prompt on the console.
 
 ### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Modifying-values-through-scripting)
