@@ -7,7 +7,7 @@ On each FeedbackPlayer, you can find the Use Time Scale toggle.
 - If enabled, the speed of the feedbacks will be affected by the time scale value found at `JuceFeedbacks.TimeScale`. You can easily change this value at any point. It is 1.0f by default.
 - If disabled, the speed of the feedback won't be affected by any time scale.
 
-The Unity time scale never affects FeedbackPlayers, since under the hood we are always using `Time.unscaledDeltaTime`.
+FeedbackPlayers are never affected by the Unity's time scale, since under the hood we are always using `Time.unscaledDeltaTime`.
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide37.png)
 
