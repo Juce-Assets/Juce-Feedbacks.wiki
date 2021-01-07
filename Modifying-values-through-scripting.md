@@ -21,4 +21,4 @@ Keep in mind that you need to change the values before playing the FeedbacksPlay
 
 ![](https://github.com/Juce-Assets/Juce-Feedbacks/blob/develop/Misc/UserGuide/UserGuide30.png)
 
-### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Creating-new-feedbacks)
+### [Next section](https://github.com/Juce-Assets/Juce-Feedbacks/wiki/Time-scale)
